@@ -1,5 +1,5 @@
 /* Service worker do Life's Time. Cache completo na instalação; nova versão só assume quando você tocar em "Atualizar". */
-const CACHE = 'lifestime-b1705e43f32b'
+const CACHE = 'lifestime-1258c99af75b'
 const FILES = ["./","./app.css","./app.js","./apple-touch-icon.png","./icon-192.png","./icon-512.png","./icon-maskable.png","./manifest.webmanifest"]
 self.addEventListener('install', e => {
   // addAll é atômico: se um arquivo falhar, a instalação inteira falha e a versão atual continua valendo.
